@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Change Paragraph Content</title>
+    <script>
+        // JavaScript function to change the paragraph text
+        function changeContent() {
+            // Select the <p> inside the div with id "myElement"
+            var para = document.querySelector("#myElement p");
+            // Change its content
+            para.textContent = "Hello there!";
+        }
+
+        // Run the function after the page loads
+        window.onload = changeContent;
+    </script>
+</head>
+<body>
+
+<div id="myElement">
+    <p>Welcome to my website!</p>
+</div>
+
+</body>
+</html>
